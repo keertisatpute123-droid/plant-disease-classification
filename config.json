@@ -1,0 +1,25 @@
+{
+  "model_name": "efficientnet_b0",
+  "image_size": 224,
+  "normalize_mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "normalize_std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "num_classes": 38,
+  "test_accuracy": 0.9947213356248465,
+  "test_macro_f1": 0.9935006222757847,
+  "training_date": "2026-12-01",
+  "library_versions": {
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "numpy": "2.4.6",
+    "pillow": "11.3.0",
+    "onnxruntime": "1.32.0"
+  }
+}
